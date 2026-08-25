@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة المراسلات والخطابات الرسمية",
+  "description": "منظومة متكاملة لإنشاء وأرشفة المراسلات الرسمية والخطابات الورقية وإدارة القوالب المعتادة والربط مع Google Workspace",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

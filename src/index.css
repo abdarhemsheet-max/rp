@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-amiri {
+    font-family: 'Amiri', serif;
+  }
+  .font-cairo {
+    font-family: 'Cairo', sans-serif;
+  }
+  .font-tajawal {
+    font-family: 'Tajawal', sans-serif;
+  }
+}
+
+/* Natural Tones Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1EDE7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6CFC7;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5D6D5F;
+}
+
+::selection {
+  background-color: #5D6D5F;
+  color: #FFFFFF;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 210mm !important;
+    min-height: 297mm !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    background-color: #ffffff !important;
+  }
+  input, textarea {
+    border: none !important;
+    background: transparent !important;
+    resize: none !important;
+  }
+}
+
+/* Watermark rotating */
+.watermark-overlay {
+  transform: translate(-50%, -50%) rotate(-35deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Paper sheet shadow & A4 layout */
+.paper-a4 {
+  width: 210mm;
+  min-height: 297mm;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+/* Caret styling for direct word on-paper editing */
+.paper-a4 input, .paper-a4 textarea {
+  caret-color: #5D6D5F;
+}
+
+@media screen and (max-width: 850px) {
+  .paper-a4 {
+    width: 100%;
+    min-height: auto;
+  }
+}
+
